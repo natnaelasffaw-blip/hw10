@@ -1,0 +1,13 @@
+{
+  "name": "stock-ticker-search",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

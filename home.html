@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stock Ticker Lookup</title>
+</head>
+<body>
+  <h1>Stock Ticker Lookup</h1>
+  <form action="/process" method="get">
+    <fieldset>
+      <legend>Search by</legend>
+      <label><input type="radio" name="type" value="ticker" checked> Stock ticker</label>
+      <label><input type="radio" name="type" value="name"> Company name</label>
+    </fieldset>
+    <p>
+      <label for="query">Ticker or company name</label>
+      <input id="query" name="q" required maxlength="100" placeholder="AAPL or Blizzard">
+      <button type="submit">Search</button>
+    </p>
+  </form>
+</body>
+</html>
